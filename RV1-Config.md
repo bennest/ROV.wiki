@@ -25,6 +25,8 @@ Expand menu _Devices_ and click on _Insert Guest Additions CD image_...
 
 `sudo reboot`
 
+Ok so how do I know if it's worked? Going back to [original instructions](https://thepi.io/how-to-run-raspberry-pi-desktop-on-windows-or-macos/)
+
 
 
 
