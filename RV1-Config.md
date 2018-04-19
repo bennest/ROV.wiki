@@ -41,9 +41,7 @@ From the Folder Path dropdown many, select Other… and then the folder you’d 
 
 If you start your virtual machine again and launch the file manager, you should see your shared folder with the prefix “sf_” in the /media directory. Any file you put in that folder will also show up in the corresponding folder in/on your PC or Mac, and vice versa.
 
-Ok that didn't work
-
-
+Ok that didn't work. Giving up on the shared folders, I don't really need them anyway.
 
 
 
