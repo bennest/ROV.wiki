@@ -11,7 +11,7 @@ Blink Example 2 | ![](http://www.deviceplus.com/wp-content/uploads/2015/11/Scrat
 Motor control | [here](http://simplesi.net/scratchgpio/using-motors/)||
 Supports servo control|[here](http://simplesi.net/servos/)|||
 Supports software PWM?|[here](https://sparkfuneducation.com/how-to/scratch-gpio-control-guide.html)||
-Can drive Adafruit 16-channel PWM module|[here again](htt|p://simplesi.net/servos/)|Documented [here](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratch.client.adapters.i2c.pca9685)|
+Can drive Adafruit 16-channel PWM module|[here again](http://simplesi.net/servos/)|Documented [here](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratch.client.adapters.i2c.pca9685)|
 Does it support local camera|||
 Does it support remote camera?|||
 Does it support remote pi?|||
