@@ -16,13 +16,12 @@ Enabled i2c using `sudo raspi-config`, got this:
 
 `sudo reboot`
 
-`sudo nano /etc/modprobe.d/raspi-blacklist.conf` and comment out `blacklist i2c-bcm2708`
+Adafruit doco says to do `sudo nano /etc/modprobe.d/raspi-blacklist.conf` and comment out `blacklist i2c-bcm2708`, but on my Pi that module wasn't blacklisted.
 
 add the following lines to `/etc/modules` 
-```
-i2c-dev 
-i2c-bcm2708
-```
+`i2c-dev` - was already there 
+`i2c-bcm2708` - added
+
 ## Testing I2C
 
 Now when you log in you can type the following command to see all the connected devices
