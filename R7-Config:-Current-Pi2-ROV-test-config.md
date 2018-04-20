@@ -1,6 +1,6 @@
 Imaged from `2017-11-29-raspbian-stretch.img`
 
-Applied configlet `ssh/wpa_supplicant`](https://github.com/bennest/ROV/wiki/Configlet:-ssh-wpa_supplicant) from PC-mounted SD card `/boot` directory
+Applied configlet [`ssh/wpa_supplicant`](https://github.com/bennest/ROV/wiki/Configlet:-ssh-wpa_supplicant) from PC-mounted SD card `/boot` directory
 
 `sudo apt-get update`
 
