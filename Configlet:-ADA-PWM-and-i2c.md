@@ -30,6 +30,8 @@ Now when you log in you can type the following command to see all the connected 
 
 `sudo i2cdetect -y 1`
 
+and... it's not working.
+
 # Setting up the Adafruit 16 Channel Servo Driver
 
 Hooking it up instructions [here](https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/hooking-it-up)
