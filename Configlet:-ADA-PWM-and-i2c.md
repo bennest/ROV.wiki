@@ -12,14 +12,16 @@ Enabled i2c using `sudo raspi-config`, got this:
 
 `sudo modprobe i2c-dev` - recommended by [`scratchClient` doco](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratchClient.operation.installation.i2c), but not by [Adafruit doco](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c).
 
-'sudo apt-get install -y i2c-tools', but Pi says already most recent version. Might need to do this on the Pi Zero.
+`sudo apt-get install -y i2c-tools`, but Pi says already most recent version. Might need to do this on the Pi Zero.
 
 `sudo reboot`
 
 Adafruit doco says to do `sudo nano /etc/modprobe.d/raspi-blacklist.conf` and comment out `blacklist i2c-bcm2708`, but on my Pi that module wasn't blacklisted.
 
 add the following lines to `/etc/modules` 
+
 `i2c-dev` - was already there 
+
 `i2c-bcm2708` - added
 
 ## Testing I2C
