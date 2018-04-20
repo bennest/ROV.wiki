@@ -1,4 +1,6 @@
-# Setting up i2c, from [here](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratchClient.operation.installation.i2c).
+# Setting up i2c
+
+[Recipe here](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratchClient.operation.installation.i2c).
 
 Doc says `sudo apt-get install python-smbus`, Pi says it's already up to date
 
@@ -14,10 +16,24 @@ Enabled i2c using `sudo raspi-config`, got this:
 
 `sudo reboot`
 
-# Testing I2C
+`sudo nano /etc/modprobe.d/raspi-blacklist.conf` and comment out `blacklist i2c-bcm2708`
+
+add the following lines to `/etc/modules` 
+```
+i2c-dev 
+i2c-bcm2708
+```
+## Testing I2C
 
 Now when you log in you can type the following command to see all the connected devices
 
 `sudo i2cdetect -y 1`
+
+# Setting up the Adafruit 16 Channel Servo Driver
+
+Hooking it up instructions [here](https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/hooking-it-up)
+
+## Python sample code install instructions [here](https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/using-the-adafruit-library)
+
 
 
