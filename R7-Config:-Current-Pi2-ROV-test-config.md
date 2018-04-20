@@ -9,3 +9,7 @@ Applied configlet: [`ssh/wpa_supplicant`](https://github.com/bennest/ROV/wiki/Co
 Changed `hostname` to `r7`
 
 Change pi user `password` to `piy`
+
+Applied configlet: [`scratchClient setup`]()
+
+
