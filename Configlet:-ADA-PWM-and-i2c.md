@@ -1,4 +1,4 @@
-#Setting up i2c, from [here](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratchClient.operation.installation.i2c).
+# Setting up i2c, from [here](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratchClient.operation.installation.i2c).
 
 Doc says `sudo apt-get install python-smbus`, Pi says it's already up to date
 
@@ -14,7 +14,7 @@ Enabled i2c using `sudo raspi-config`, got this:
 
 `sudo reboot`
 
-#Testing I2C
+# Testing I2C
 
 Now when you log in you can type the following command to see all the connected devices
 
