@@ -32,6 +32,12 @@ Now when you log in you can type the following command to see all the connected 
 
 and... it's not working.
 
+Adding `dtparam=i2c1=on` to `/boot/config.txt` per the instructions [here](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c), still no dice.
+
+Repatched everything in the board setup, still no action.
+
+Added `KERNEL=="i2c-[0-7]",MODE="0666"` to the new file `/etc/udev/rules.d/90-i2c.rules` per [these instructions, step 4.]()https://blogs.ncl.ac.uk/francisfranklin/2014/03/23/using-i2c-with-the-raspberry-pi-step-1-modules-and-packages/
+
 # Setting up the Adafruit 16 Channel Servo Driver
 
 Hooking it up instructions [here](https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/hooking-it-up)
