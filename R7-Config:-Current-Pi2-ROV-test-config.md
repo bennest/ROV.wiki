@@ -13,3 +13,6 @@ Change pi user `password` to `piy`
 Applied configlet: [`scratchClient setup`]()
 
 
+
+
+
