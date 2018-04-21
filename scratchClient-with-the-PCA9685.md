@@ -1,14 +1,16 @@
 # scratchClient setup for the PCA9685
 
-[Doco] says:
-> 6.3.5.  PCA9685 16-channel, 12-bit PWM LED controller
-The Adapter adapter.i2cAdapter.PWM_PCA9685 controls this device.
+[Doco](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratch.client.adapters.i2c.pca9685) says:
 
-See sample configuration scratchClient/config/config_PCA9685.xml
+> ## 6.3.5.  PCA9685 16-channel, 12-bit PWM LED controller
 
-In scratch, create variables 'channel_0', 'channel_1', .. 'channel_11'. The values are 0..100. Value 0 is no signal; 100 is full cycle filled.
+> The Adapter adapter.i2cAdapter.PWM_PCA9685 controls this device.
 
-In scratch, create variables 'servo_0', 'servo_1', .. 'servo_11'. The values are 0..100. Value 0 is 1ms; 100 is 2ms in a 20ms period.
+> See sample configuration scratchClient/config/config_PCA9685.xml
 
-The PCA9865 has 12 bit resolution, which is not challenged with values from scratch in range 0..100. This value is choosen for consistency with other adapters.
+> In scratch, create variables 'channel_0', 'channel_1', .. 'channel_11'. The values are 0..100. Value 0 is no signal; 100 is full cycle filled.
+
+> In scratch, create variables 'servo_0', 'servo_1', .. 'servo_11'. The values are 0..100. Value 0 is 1ms; 100 is 2ms in a 20ms period.
+
+> The PCA9865 has 12 bit resolution, which is not challenged with values from scratch in range 0..100. This value is choosen for consistency with other adapters.
 
