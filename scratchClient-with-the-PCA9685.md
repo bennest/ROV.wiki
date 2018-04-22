@@ -14,3 +14,12 @@
 
 > The PCA9865 has 12 bit resolution, which is not challenged with values from scratch in range 0..100. This value is choosen for consistency with other adapters.
 
+# Setting up scratchClient
+
+[Doco](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratch.remote.sensor.protocol) says:
+
+> When 'remote sensor connections' in scratch are enabled, scratch opens a port 42001 and waits for clients to connect.
+
+Instructions on enabling RSC [here](https://en.scratch-wiki.info/wiki/Remote_Sensor_Connections)
+
+Done.
