@@ -23,3 +23,15 @@
 Instructions on enabling RSC [here](https://en.scratch-wiki.info/wiki/Remote_Sensor_Connections)
 
 Done.
+
+Further, doco again says:
+
+> ## 9.7.2.  Enable remote connection (without user interaction)
+
+>When a project uses remote connection, this is stored in the project file and enabled again when project is reloaded. Unfortunately, there is some user interaction needed to enable it.
+
+> In newer scratch releases for raspberry (e.g. 2015-11-11), there is a config file setting which bypasses this dialog.
+
+> `remoteconnectiondialog = 0`
+
+> Look for file home/pi/.scratch.ini and add this statement. If this file is not available, just create it.
