@@ -14,7 +14,16 @@
 
 > The PCA9865 has 12 bit resolution, which is not challenged with values from scratch in range 0..100. This value is choosen for consistency with other adapters.
 
-# Setting up scratchClient
+# Launching scratchClient
+
+`cd ~/scratchClient`
+`sudo python3 src/scratchClient.py -config config/config_PCA9685.xml`
+
+# Web GUI
+
+Can be accessed remotely if use `-guiRemote`
+
+# Remote Connected Scratch
 
 [Doco](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratch.remote.sensor.protocol) says:
 
@@ -35,3 +44,16 @@ Further, doco again says:
 > `remoteconnectiondialog = 0`
 
 > Look for file home/pi/.scratch.ini and add this statement. If this file is not available, just create it.
+
+## 9.7.1. Start scratch into presentation mode
+What is this:
+
+Starting scratch into presentation mode can be done on RaspberryPi by adding the 'presentation' keyword to the command line.
+
+scratch presentation [scriptname]
+When starting scratch from a background process then add the X display
+
+scratch presentation [scriptname] -display :0
+This will be needed when you 'remote login' to a linux system.
+
+Starting with 'presentation'-flag also issues a green-flag-event.
