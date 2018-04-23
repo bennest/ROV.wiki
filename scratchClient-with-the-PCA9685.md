@@ -54,3 +54,7 @@ scratch presentation [scriptname] -display :0
 This will be needed when you 'remote login' to a linux system.
 
 Starting with 'presentation'-flag also issues a green-flag-event.
+
+# Scratch 2
+
+Some info on how remote connections work [here](http://scratched.gse.harvard.edu/discussions/computer-science-education/how-can-i-connect-scratch-using-python)
