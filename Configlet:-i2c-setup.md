@@ -1,5 +1,7 @@
 # Setting up i2c
 
+## Installation
+
 Enable i2c using `sudo raspi-config`.
 
 `sudo modprobe i2c-dev` - recommended by [`scratchClient` doco](http://www.heppg.de/ikg/administration/pi/scratchClient/doc/html/scratchClient.html#scratchClient.operation.installation.i2c), but not by [Adafruit doco](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c).
