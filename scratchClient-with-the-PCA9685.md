@@ -26,9 +26,9 @@ Then launch `scratchClient`:
 
 `cd ~/scratchClient`
 
-`sudo python3 src/scratchClient.py -config config/config_PCA9685.xml -guiRemote`
+`sudo python3 src/scratchClient.py -config config/config_PCA9685.xml`
 
-`-guiRemote` flag allows you to open the GUI in the browser of a remote machine.
+Seems like `-guiRemote` flag is deprecated.
 
 # Remote Connected Scratch
 
