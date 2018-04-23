@@ -12,6 +12,8 @@ add the following line to `/etc/modules`
 
 ## Testing I2C
 
+`sudo apt-get install i2c-tools` will give you `i2cdetect`, which is your friend.
+
 Now when you log in you can type the following command to see all the connected devices
 
 `sudo i2cdetect -y 1`
