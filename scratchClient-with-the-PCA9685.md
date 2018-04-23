@@ -55,6 +55,9 @@ This will be needed when you 'remote login' to a linux system.
 
 Starting with 'presentation'-flag also issues a green-flag-event.
 
+# Connecting to Scratch in a browser
+
+Use [ScratchX](http://scratchx.org/#scratch) per [this doco](http://heppg.de/ikg/wordpress/?cat=10)
 # Scratch 2
 
 Some info on how remote connections work [here](http://scratched.gse.harvard.edu/discussions/computer-science-education/how-can-i-connect-scratch-using-python)
