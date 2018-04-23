@@ -7,3 +7,9 @@ Used `sudo raspi-config` to:
 * change hostname to `r3`
 * enable `i2c` interface
 
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
+
+
