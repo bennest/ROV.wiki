@@ -20,7 +20,7 @@
 
 > When 'remote sensor connections' in scratch are enabled, scratch opens a port 42001 and waits for clients to connect.
 
-Instructions on enabling RSC [here](https://en.scratch-wiki.info/wiki/Remote_Sensor_Connections)
+Instructions on enabling RSC [here](https://en.scratch-wiki.info/wiki/Remote_Sensor_Connections). Note that this works for Scratch 1.4 on the Pi, if you want to use Scratch in a browser see section below.
 
 Then launch `scratchClient`:
 
