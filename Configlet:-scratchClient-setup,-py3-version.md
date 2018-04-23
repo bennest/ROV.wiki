@@ -4,11 +4,8 @@
 
 ```bash
 cd ~
-
 wget -O scratchClient.tar.gz http://heppg.de/download/scratchClient/scratchClient.tar.gz
-
 tar xzf scratchClient.tar.gz
-
 sudo chmod +r -R scratchClient/
 ```
 
