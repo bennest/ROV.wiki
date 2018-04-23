@@ -48,6 +48,8 @@ Consequently not sure which, if any, steps in this section were actually necessa
 
 Hooking it up instructions [here](https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/hooking-it-up)
 
+![PCA9685 Hookup](https://cdn-learn.adafruit.com/assets/assets/000/001/720/original/raspberry_pi_ServoSketch.png?1396775653)
+
 ## Python sample code install instructions [here](https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/using-the-adafruit-library)
 
 `git clone https://github.com/adafruit/Adafruit_Python_PCA9685.git`
