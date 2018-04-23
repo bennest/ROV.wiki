@@ -22,12 +22,13 @@
 
 Instructions on enabling RSC [here](https://en.scratch-wiki.info/wiki/Remote_Sensor_Connections)
 
+Then launch `scratchClient`:
+
 `cd ~/scratchClient`
-`sudo python3 src/scratchClient.py -config config/config_PCA9685.xml`
 
-# Web GUI
+`sudo python3 src/scratchClient.py -config config/config_PCA9685.xml -guiRemote`
 
-Can be accessed remotely if use `-guiRemote`
+`-guiRemote` flag allows you to open the GUI in the browser of a remote machine.
 
 # Remote Connected Scratch
 
