@@ -1,6 +1,6 @@
 # Set static IP address
 
-```bash
+```Shell
 interface eth0
 static ip_address=192.168.1.xxx/24
 static routers=192.168.0.1
