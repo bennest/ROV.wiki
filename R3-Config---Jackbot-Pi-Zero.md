@@ -18,6 +18,12 @@ Applied [Configlet: i2c setup](https://github.com/bennest/ROV/wiki/Configlet:-i2
 
 Applied [Configlet: scratchClient setup](https://github.com/bennest/ROV/wiki/Configlet:-scratchClient-setup)
 
-Applied []()
+Running Scratch on the Pi 2 (`192.168.1.4`)
 
-2018-04-23 15:31:58,599 [INFO] __main__ - 1221: Connected to Scratch !
+Launched with:
+
+`sudo python3 ~/scratchClient/src/scratchClient.py -config ~/scratchClient/config/config_PCA9685.xml`
+
+Lo and behold, `2018-04-23 15:31:58,599 [INFO] __main__ - 1221: Connected to Scratch`!
+
+And yes, motor test worked too!
