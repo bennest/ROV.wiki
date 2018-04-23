@@ -1,6 +1,6 @@
 # Set static IP address
 
-Edit `etc/dhcpcd.conf` to read:
+Edit `/etc/dhcpcd.conf` to read:
 
 ```
 interface eth0
