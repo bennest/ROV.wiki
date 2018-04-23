@@ -1,6 +1,8 @@
 # Set static IP address
 
-```console
+Edit `etc/dhcpcd.conf` to read:
+
+```
 interface eth0
 static ip_address=192.168.1.xxx/24
 static routers=192.168.0.1
