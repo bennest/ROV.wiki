@@ -16,7 +16,7 @@ Applied configlet [`ssh/wpa_supplicant`](https://github.com/bennest/ROV/wiki/Con
 
 Applied configlet: [`i2c Setup`](https://github.com/bennest/ROV/wiki/Configlet:-i2c-setup)
 
-Applied configlet: [`scratchClient setup, py3 version`](https://github.com/bennest/ROV/wiki/Configlet:-scratchClient-setup,-py3-version)
+Applied configlet: [`scratchClient setup`](https://github.com/bennest/ROV/wiki/Configlet:-scratchClient-setup)
 
 Python test of the `PCA9685` board was a winner!
 
