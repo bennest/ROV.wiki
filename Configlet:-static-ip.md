@@ -10,9 +10,3 @@ static domain_name_servers=192.168.1.1 8.8.8.8
 ```
 
 Replace "xxx" with desired ip address. 
-
-Append `/etc/network/interfaces` with:
-
-```
-auto wlan0
-iface wlan0 inet manual
