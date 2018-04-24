@@ -18,7 +18,7 @@ Applied configlet: [`i2c Setup`](https://github.com/bennest/ROV/wiki/Configlet:-
 
 Applied configlet: [`scratchClient setup`](https://github.com/bennest/ROV/wiki/Configlet:-scratchClient-setup)
 
-Python test of the `PCA9685` board was a winner!
+Burned an iso called `alpha1a_bot_1.0.img`
 
 
 
