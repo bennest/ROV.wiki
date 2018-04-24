@@ -22,9 +22,9 @@ Burned an iso called `alpha1a_bot_1.0.img`
 ----
 Applied configlet: [`static ip`](https://github.com/bennest/ROV/wiki/Configlet:-static-ip) to set `ip addr` to `192.168.1.103`
 
-Created `.bash_aliases` file with the following line:
+Inserted this into the `/etc/rc.local` file, before the `exit 0` line:
 
-`alias sc='sudo python3 ~/scratchClient/src/scratchClient.py -host 192.168.1.107 -config ~/scratchClient/config/config_PCA9685.xml &'`
+`python3 /home/pi/scratchClient/src/scratchClient.py -host 192.168.1.107 -config /home/pi/scratchClient/config/config_PCA9685.xml &'`
 
 
 
