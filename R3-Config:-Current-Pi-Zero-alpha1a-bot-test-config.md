@@ -1,4 +1,4 @@
-Imaged from `2017-11-29-raspbian-stretch.img`
+Imaged from `2018-04-18-raspbian-stretch-lite.img`
 
 Applied configlet [`ssh/wpa_supplicant`](https://github.com/bennest/ROV/wiki/Configlet:-ssh-wpa_supplicant) from PC-mounted SD card `/boot` directory
 
@@ -6,9 +6,13 @@ Applied configlet [`ssh/wpa_supplicant`](https://github.com/bennest/ROV/wiki/Con
 
 `sudo apt-get upgrade`
 
-Changed `hostname` to `r7`
+`sudo raspi-config`:
 
-Change pi user `password` to `piy`
+* Changed `hostname` to `alpha1a`
+
+* Change pi user password to `piy`
+
+* enabled `i2c`
 
 Applied configlet: [`i2c Setup`](https://github.com/bennest/ROV/wiki/Configlet:-i2c-setup)
 
