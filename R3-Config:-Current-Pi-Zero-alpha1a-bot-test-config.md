@@ -8,7 +8,7 @@ Applied configlet [`ssh/wpa_supplicant`](https://github.com/bennest/ROV/wiki/Con
 
 `sudo raspi-config`:
 
-* Changed `hostname` to `alpha1a`
+* Changed `hostname` to `alpha1a-bot`
 
 * Change pi user password to `piy`
 
@@ -19,6 +19,9 @@ Applied configlet: [`i2c Setup`](https://github.com/bennest/ROV/wiki/Configlet:-
 Applied configlet: [`scratchClient setup`](https://github.com/bennest/ROV/wiki/Configlet:-scratchClient-setup)
 
 Burned an iso called `alpha1a_bot_1.0.img`
+
+Applied configlet: [`static ip`](https://github.com/bennest/ROV/wiki/Configlet:-static-ip) to set `ip addr` to `192.168.1.103`
+
 
 
 
