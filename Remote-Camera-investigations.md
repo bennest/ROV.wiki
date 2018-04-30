@@ -8,7 +8,7 @@ Can use `scratchClient` to [execute Linux commands](https://lb.raspberrypi.org/f
 
 Consider ZoneMinder to handle the streams? [Here](http://zoneminder.blogspot.com.au/p/rasbpeery-pi-zero-camera.html)'s an article on how to set it up.
 
-There's a nice video at: (https://www.raspberrypi.org/help/camera-module-setup/)
+There's a nice video at: https://www.raspberrypi.org/help/camera-module-setup/
 
 
 
