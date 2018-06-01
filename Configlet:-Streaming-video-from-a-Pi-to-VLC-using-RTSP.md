@@ -11,10 +11,10 @@ Create a script to turn your Raspberry Pi into a RTSP streaming server.
 
 Create the file `/home/pi/stream-rtsp.sh`:
 
-'''
-#!/bin/bash
-raspivid -o - -t 0 -w 800 -h 600 -fps 12 | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/stream}' :demux=h264
-'''
+
+> #!/bin/bash
+> raspivid -o - -t 0 -w 800 -h 600 -fps 12 | cvlc -vvv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/stream}' :demux=h264
+
 'sudo chmod +x stream-rtsp.sh'
 
 Start it:
@@ -25,19 +25,19 @@ I did find a page that discussed performance with streaming, and how to assign m
 Set it to run on startup:
 Sudo nano create the file `/etc/systemd/system/stream-rtsp.service`
 
-`[Unit]`
-`Description=auto start stream`
-`After=multi-user.target`
-
-`[Service]`
-`Type=simple`
-`ExecStart=/home/pi/stream-rtsp.sh`
-`User=pi`
-`WorkingDirectory=/home/pi`
-`Restart=on-failure`
-
-`[Install]`
-`WantedBy=multi-user.target`
+> [Unit]
+> Description=auto start stream
+> After=multi-user.target
+>
+> [Service]
+> Type=simple
+> ExecStart=/home/pi/stream-rtsp.sh
+> User=pi
+> WorkingDirectory=/home/pi
+> Restart=on-failure
+>
+> [Install]
+> WantedBy=multi-user.target
 
 Set the service to auto start:
 
