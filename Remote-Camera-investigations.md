@@ -2,6 +2,8 @@
 
 From [here](https://www.raspberrypi.org/forums/viewtopic.php?t=130996) I managed to get the camera working after a lot of research! There is firmware bug on the revision 2 Raspberry whereby if I2C is enabled in the config (as mine was) the camera won't work. Disable it and run raspistill -d 40000 (in terminal).
 
+Look at [Video block instructions](https://en.scratch-wiki.info/wiki/Turn_Video_()_(block))
+
 Perhaps use `raspistill`? Seems like there's a preview (continuous) mode, not sure where it sends the video stream or how it would work remotely. Discussion [here](https://www.raspberrypi.org/forums/viewtopic.php?p=454138).
 
 Can use `scratchClient` to [execute Linux commands](https://lb.raspberrypi.org/forums/viewtopic.php?t=135026).
